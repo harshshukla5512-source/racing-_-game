@@ -178,5 +178,26 @@ document.addEventListener("keydown",e=>{
  if(e.key==="ArrowRight")move(1);
 });
 </script>
+ 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("App Ready"))
+      .catch(error => console.log(error));
+  });
+}
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("App Ready"))
+      .catch(error => console.log(error));
+  });
+}
+</script>
+
 </body>
 </html>
