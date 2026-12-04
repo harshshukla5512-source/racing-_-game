@@ -1,0 +1,13 @@
+
+{
+  "id": "./",
+  "name": "Racing Game",
+  "short_name": "Racing",
+  "description": "A fun car racing game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#111111",
+  "theme_color": "#111111"
+}
